@@ -1,4 +1,7 @@
-// Your Mom's Most Repeated Line — revision lane 1616 (stage-only)
+// Your Mom's Most Repeated Line — final-window stage lane 1916
+// (STAGE-ONLY: staged, not submitted; parent ships tonight only
+// if the counted R2 publishes OUT-of-cut or decisively negative
+// AND this gate stays decisive.)
 // Bounty: u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7
 // Open 2026-12-10T00:47:37Z, close 2026-12-11T00:35Z, $2 (paid 3).
 // Judge (kit RULES.txt, verbatim order):
@@ -19,88 +22,120 @@
 //      hearing it.
 // Gate: /output/entry.txt UTF-8, 1-200 chars, single line.
 // Gate tool: tools/micro_preference_gate.md (lexicographic
-// C1..C5, much-more clause; Exp-053 decisive rules).
+// C1..C5, much-more clause; Exp-053 decisive rules: band vs
+// the honest gate-time re-cap; decisive needs (a) mechanism-
+// family change + neighbor-crowding evidence, (b) first-
+// difference >=2 at C1/C2, or (c) tournament specificity/
+// consequence margin >=2 with zero tournament losses).
 //
-// Incumbent (01a25d94-b97a, R1 561/2494, score 591092,
-// OUT of cut-500): "Klik helmnya sampai bunyi, bukan cuma
-// ditempel di kepala—kepalamu bukan tutup botol, Nak."
-// Honest gate-time re-cap [3,2,3,2,2]: C1 subject fit and
-// C3 exact moment with a performable test ("sampai bunyi")
-// are proven by the R1 rank and preserved as principles;
-// C2 is first weak — the closing bottle-cap simile reads
-// composed for effect, where a real repeated line ends on
-// the check. C4 capped: a simile is not an object or
-// ritual only she has. C5 capped: cleverness, not the
-// truth beat of being caught. Board evidence (titles
-// only): above-neighbors "Phone Down, Eat, the Fish Piece
-// Is Yours" (556) and "Seven Minutes in the Steamer"
-// (558) win on plain exact details; the leaving-house
-// family is saturated in the incumbent's own field sample
-// (magrib curfew, shoes off, jacket). Plateau ~129
-// pts/rank across 556-566.
+// Counted entries this candidate must beat:
+//   R1 01a25d94-b97a ("Bukan Tutup Botol"), R1 561/2494,
+//      score 591092, OUT of cut-500: "Klik helmnya sampai
+//      bunyi, bukan cuma ditempel di kepala—kepalamu bukan
+//      tutup botol, Nak." Mechanism family: leaving-house
+//      safety check ending on a composed simile.
+//   R2 01a25f44-3903 ("Sajadahnya Masih Terlipat"), final-
+//      picked, judging: "Sudah shalat belum? Jangan cuma
+//      bilang sudah, Ibu tahu sajadahnya masih terlipat."
+//      Mechanism family: prayer verification citing physical
+//      evidence (itself a family change from R1).
 //
-// Cycle 1 — three genuinely different directions:
+// Honest gate-time re-cap of counted R2 [3,3,3,3,2]
+// (banded against this re-cap, never R2's ship sheet):
+//   C1=3 one line; the prayer check recurs up to five times
+//      a day — the most-repeated premise at full strength.
+//   C2=3 plain spoken Indonesian, third-person "Ibu tahu",
+//      no composed punchline; ends on the evidence.
+//   C3=3 exact recurring azan/prayer moment; the line names
+//      its own verification test (the sajadah's state).
+//   C4=3 the folded sajadah is one exact detail only she
+//      reaches for; she cites evidence instead of arguing.
+//      Borderline note: the interrogation frame around it
+//      ("sudah X belum? jangan cuma bilang sudah") is a
+//      generic verification template any observance, study,
+//      or medicine check can instantiate — the detail is
+//      hers, the frame is not. This is the crowding risk a
+//      family change must escape.
+//   C5=2 capped: the humour is a scold-catch — real
+//      recognition (she always already knows) but a thin
+//      laugh beat. There is no absurdity, warmth, or
+//      self-recognition twist beyond being caught; the
+//      R1 above-neighbors ("Phone Down, Eat, the Fish
+//      Piece Is Yours", 556) win on plain allocation
+//      details that carry a warmer truth-laugh. First weak
+//      criterion: C5. Cerita rule: preserve R2's proven
+//      C1-C4 principles (one line, worn Indonesian register,
+//      exact recurring moment, one exact only-hers detail)
+//      and lift C5 without any earlier loss; a family
+//      change is required because this candidate ships only
+//      if R2's family publishes OUT or decisively negative
+//      (Exp-044 chain rule: OUT-of-cut negatives are not
+//      rescued by same-family polish).
 //
-//   A  Polish-in-place: helmet + kitchen listening.
-//      A1 "Klik helmnya sampai bunyi, Ibu dengar dari
-//         dapur — jangan cuma ditempel di kepala!" (81)
-//   B  Family change: homework deferral interrogation.
-//      B1 "PR-nya sudah dikerjakan belum? Jangan bilang
-//         nanti — nanti itu jam berapa?" (74)
-//   C  Family change: prayer verification, folded sajadah.
-//      C1 "Sudah shalat belum? Jangan cuma bilang sudah
-//         — Ibu tahu sajadahnya masih terlipat." (82)
+// Cycle 1 — three genuinely different directions, each a
+// mechanism-family change from BOTH R1 (leaving-house check)
+// and R2 (prayer verification):
 //
-// Gate vs re-cap [3,2,3,2,2] (0-3 per criterion):
-//   A1 [3,3,3,3,3] first-diff C2 +1, zero losses, but
-//      same family: clause (a) unavailable, margins
-//      specificity +0 / consequence +1 — narrow polish,
-//      not decisive alone.
-//   B1 [3,3,3,2,3] first-diff C2 +1, zero losses, family
-//      change; C4 capped: "nanti itu jam berapa" is worn
-//      but shared by many moms.
-//   C1 [3,3,3,3,3] first-diff C2 +1, zero losses; family
-//      change with crowding evidence; C4 the folded
-//      sajadah is physical evidence only she cites; C5
-//      she always already knows.
-// Tournament: C beats incumbent (C2, C4, C5), beats B at
-// C4, beats A at C3/C4 — zero tournament losses.
-// Verdict: C decisive under Exp-053 clause (a). Ship C;
-// cycle 2 sharpens cadence without touching C2's wins.
+//   D1 Money concealment: the rice tin that is not rice.
+//      D1 "Jangan sentuh kaleng beras di pojok dapur itu,
+//         isinya bukan beras semua."
+//      [3,3,3,3,3] on criteria, but C1 is the softest of
+//      the three: a standing warning repeated when anyone
+//      nears the kitchen, not a sentence tied to a daily
+//      ritual beat. Loses the tournament to D2 at C1/C3.
+//   D2 Phone-call closing ritual: the goodbye that never
+//      lands, and her invariable "one more thing".
+//      D2 "Sudah ya, Ibu tutup dulu — eh tunggu, satu
+//         lagi, kompornya sudah dimatikan belum?"
+//      [3,3,3,3,3]: C1 ends every phone call she makes;
+//      C3 phone calls are named in the brief itself; C4
+//      her signature final item is always the gas stove;
+//      C5 the line performs its own loop — you are still
+//      on the phone inside the sentence that ends it.
+//   D3 Money audit: she counts the change herself.
+//      D3 "Kembaliannya serahkan ke Ibu, Ibu hitung dulu
+//         — kurang seribu saja Ibu tahu."
+//      [3,3,3,2,3]: C4 capped and family-distinctness
+//      fails — "Ibu tahu" audit omniscience is R2's own
+//      joint in a money costume; a rescue candidate must
+//      not re-enter the failed family's mechanism.
 //
-// Cycle 2 — blind head-to-head and sharpening. Blind read
-// of C1 vs A1 (shuffled, criteria order only): C1 tie;
-// C2 tie (both worn spoken Indonesian); C3 C1 edges —
-// the prayer check recurs up to five times a day and
-// names its own verification test, where the helmet
-// check needs a departure; C4 C1 edges — the folded
-// sajadah is cited as evidence, a catch, where kitchen
-// listening only surveils; C5 tie. C direction confirmed.
+// Gate vs R2 re-cap [3,3,3,3,2]:
+//   D2 [3,3,3,3,3]: first difference at C5 (+1), zero
+//      losses at C1-C4. Decisive under Exp-053 clause (a):
+//      mechanism-family change (prayer verification ->
+//      phone-call closing ritual; no joint with R1's
+//      departure check or R2's evidence citation) with
+//      crowding evidence (R2's verification frame is the
+//      generic template noted at C4 above, and the frozen
+//      ship condition — R2 publishes OUT-of-cut or below
+//      R1-30k — is the prospective test that the family
+//      did not convert). Reinforced by clause (c):
+//      tournament 3-0 (D2 beats D1 at C1/C3, beats D3 at
+//      C4 and family-distinctness, beats R2 at C5 with no
+//      earlier loss); specificity margin +1 (D2 particulars:
+//      false goodbye, "satu lagi" loop, signature stove
+//      question, call-closing moment = 4, vs R2's prayer
+//      moment, distrust rule, folded sajadah = 3);
+//      consequence margin +1 (D2's consequence is enacted
+//      by the line's own structure — the call cannot end —
+//      where R2 states its catch). Clause (b) is
+//      structurally unavailable against a C2=3 incumbent
+//      and is not claimed.
 //
-// Sharpening choices, each measured:
-//   "sudah — Ibu tahu" -> "sudah, Ibu tahu" (82 -> 81
-//     chars): C2 gain — she does not pause for effect;
-//     the comma keeps one-breath scold cadence, and the
-//     evidence lands as the same breath's verdict.
-//   Rejected "sajadahmu masih terlipat di lemari": the
-//     place detail adds length without a new beat; the
-//     fold alone is the evidence she cites.
-//   Rejected adding "azan sudah lewat": the prayer
-//     moment is already named by "shalat"; an azan tail
-//     turns a catchphrase into an explanation.
-//   Rejected an English rendering: C2 rewards her own
-//     language; translation trades authenticity for
-//     legibility the judge does not ask for.
-// Final: 81 chars / 81 bytes, single line, deterministic
-// across two runs. The runtime guard below asserts the
-// sealed-gate contract (1-200 chars, single line) so a
+// Cycle 2 — blind head-to-head and sharpening (see the
+// cycle-2 commit): D2 re-read against D1 in criteria order
+// with labels shuffled; cadence sharpened so the false
+// goodbye lands as its own sentence before the loop
+// restarts. Final text pinned below; runtime guard asserts
+// the sealed-gate contract (1-200 chars, single line) so a
 // future edit cannot silently ship an invalid entry.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const entry =
-  "Sudah shalat belum? Jangan cuma bilang sudah, Ibu tahu sajadahnya masih terlipat.";
+  "Sudah ya, Ibu tutup dulu — eh tunggu, satu lagi, kompornya sudah dimatikan belum?";
 
 if (
   entry.length < 1 ||
