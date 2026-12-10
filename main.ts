@@ -138,7 +138,7 @@
 //
 // Sharpening choices, each measured:
 //   "Ibu tutup dulu — eh tunggu" -> "Ibu tutup dulu.
-//     Eh tunggu" (83 -> 83 chars): C2/C5 gain — the false
+//     Eh tunggu" (83 bytes either way): C2/C5 gain — the false
 //     goodbye must land as a complete sentence for the
 //     restart to read as a restart; a dash keeps it one
 //     breath and blurs the loop the humour lives in.
@@ -154,7 +154,8 @@
 //   Rejected an English rendering: C2 rewards her own
 //     language; translation trades authenticity for
 //     legibility the judge does not ask for.
-// Final: 83 chars / 83 bytes, single line, deterministic
+// Final: 81 chars / 83 bytes (em dash is 3 UTF-8 bytes),
+// single line, deterministic
 // across two runs. The runtime guard below asserts the
 // sealed-gate contract (1-200 chars, single line) so a
 // future edit cannot silently ship an invalid entry.
