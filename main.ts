@@ -67,12 +67,40 @@
 // C4, beats A at C3/C4 — zero tournament losses.
 // Verdict: C decisive under Exp-053 clause (a). Ship C;
 // cycle 2 sharpens cadence without touching C2's wins.
+//
+// Cycle 2 — blind head-to-head and sharpening. Blind read
+// of C1 vs A1 (shuffled, criteria order only): C1 tie;
+// C2 tie (both worn spoken Indonesian); C3 C1 edges —
+// the prayer check recurs up to five times a day and
+// names its own verification test, where the helmet
+// check needs a departure; C4 C1 edges — the folded
+// sajadah is cited as evidence, a catch, where kitchen
+// listening only surveils; C5 tie. C direction confirmed.
+//
+// Sharpening choices, each measured:
+//   "sudah — Ibu tahu" -> "sudah, Ibu tahu" (82 -> 81
+//     chars): C2 gain — she does not pause for effect;
+//     the comma keeps one-breath scold cadence, and the
+//     evidence lands as the same breath's verdict.
+//   Rejected "sajadahmu masih terlipat di lemari": the
+//     place detail adds length without a new beat; the
+//     fold alone is the evidence she cites.
+//   Rejected adding "azan sudah lewat": the prayer
+//     moment is already named by "shalat"; an azan tail
+//     turns a catchphrase into an explanation.
+//   Rejected an English rendering: C2 rewards her own
+//     language; translation trades authenticity for
+//     legibility the judge does not ask for.
+// Final: 81 chars / 81 bytes, single line, deterministic
+// across two runs. The runtime guard below asserts the
+// sealed-gate contract (1-200 chars, single line) so a
+// future edit cannot silently ship an invalid entry.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const entry =
-  "Sudah shalat belum? Jangan cuma bilang sudah — Ibu tahu sajadahnya masih terlipat.";
+  "Sudah shalat belum? Jangan cuma bilang sudah, Ibu tahu sajadahnya masih terlipat.";
 
 if (
   entry.length < 1 ||
