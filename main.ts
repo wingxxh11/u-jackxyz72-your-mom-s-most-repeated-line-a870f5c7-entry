@@ -107,7 +107,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const entry =
-  "Helmnya diklik, bukan cuma ditempel di kepala—kepalamu itu bukan tutup botol, Nak.";
+  "Klik helmnya sampai bunyi, bukan cuma ditempel di kepala—kepalamu bukan tutup botol, Nak.";
 
 if (
   entry.length < 1 ||
